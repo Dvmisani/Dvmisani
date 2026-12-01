@@ -15,11 +15,11 @@
 
 ### 🧑‍💻 About Me
 
-I am an **Information Technology** graduate (**UNISA**, Diploma in IT) who builds resilient backend systems, transactional APIs, and cloud-ready services. I enjoy tackling concurrency challenges, automating repetitive workflows, and shipping clean, reliable code.
+Backend software engineer building resilient APIs, transactional engines, and cloud-ready systems in **C#** and **.NET**. I focus on solving concurrency bottlenecks, automating repetitive developer workflows, and shipping reliable software.
 
 - 🔭 **Focus Areas:** Enterprise Backend Engineering, FinTech Ledgers, Event Sourcing & CQRS, Hybrid AI/RAG Architectures
 - ⚙️ **Primary Environment:** C# / .NET, SQL Server, MySQL, Apache Kafka, Docker, and Microsoft Azure
-- 🎓 **Certifications & Credentials:** Oracle APEX Cloud Developer Certified | Diploma in IT (UNISA & Richfield)
+- 🏅 **Certification:** Oracle APEX Cloud Developer Certified
 
 ---
 
