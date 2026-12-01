@@ -60,7 +60,7 @@
 
 <div align="center">
 
-![Dumisani's GitHub Stats](https://github-readme-stats.vercel.app/api?username=Dvmisani&show_icons=true&theme=tokyonight&hide_border=true)
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Dvmisani&layout=compact&theme=tokyonight&hide_border=true)
+[![GitHub Streak](https://streak-stats.demolab.com?user=Dvmisani&theme=tokyonight&hide_border=true)](https://git.io/streak-stats)
 
 </div>
+
