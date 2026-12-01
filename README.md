@@ -56,11 +56,14 @@
 
 ---
 
-### 📊 GitHub Activity
+### 🔗 Connect & Live Demos
 
 <div align="center">
 
-[![GitHub Streak](https://streak-stats.demolab.com?user=Dvmisani&theme=tokyonight&hide_border=true)](https://git.io/streak-stats)
+[![Live FinTech API](https://img.shields.io/badge/Live_Demo-FinTech_Ledger_Swagger-0078D4?style=for-the-badge&logo=swagger&logoColor=white)](https://fintech-wallet-ledger-dvmisani.azurewebsites.net/swagger)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-dvmisani-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/dvmisani)
+[![X](https://img.shields.io/badge/X-@dvmisani-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/dvmisani)
 
 </div>
+
 
