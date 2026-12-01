@@ -15,7 +15,7 @@
 
 ### 🧑‍💻 About Me
 
-**Information Technology** graduate (**UNISA** — Diploma in IT) focused on designing resilient backend architectures, high-integrity transactional APIs, and event-driven systems. I enjoy solving concurrency challenges, automating developer workflows, and shipping production-ready cloud services.
+I am an **Information Technology** graduate (**UNISA**, Diploma in IT) who builds resilient backend systems, transactional APIs, and cloud-ready services. I enjoy tackling concurrency challenges, automating repetitive workflows, and shipping clean, reliable code.
 
 - 🔭 **Focus Areas:** Enterprise Backend Engineering, FinTech Ledgers, Event Sourcing & CQRS, Hybrid AI/RAG Architectures
 - ⚙️ **Primary Environment:** C# / .NET, SQL Server, MySQL, Apache Kafka, Docker, and Microsoft Azure
@@ -39,19 +39,19 @@
 #### 1. [FinTech Wallet & Double-Entry Ledger API](https://github.com/Dvmisani/FinTech-Wallet-Ledger-API)
 > High-integrity financial transaction engine built with **C#**, **.NET 10**, **SQL Server**, and **Entity Framework Core**.
 - **Concurrency & Safety:** Implemented pessimistic row-level locking (`UPDLOCK, ROWLOCK`), idempotency keys with payload hashing, and automated fraud screening.
-- **Reliability & Testing:** Built with the transactional outbox pattern and verified via **xUnit** integration tests running against **Testcontainers** SQL Server instances.
+- **Reliability & Testing:** Built with the transactional outbox pattern and verified through **xUnit** integration tests running against **Testcontainers** SQL Server instances.
 - **Deployment:** Containerized and deployed live on **Azure App Service** with OpenAPI/Swagger documentation.
 
 #### 2. Event-Driven Trading Exchange Backend
 > Low-latency order-matching architecture powered by **.NET 10**, **Apache Kafka**, **SQL Server**, **SignalR**, and **WebSockets**.
-- **Architecture:** Implements **Event Sourcing** and **CQRS** to separate high-throughput order ingestion from real-time market data projections.
+- **Architecture:** Uses **Event Sourcing** and **CQRS** to separate high-throughput order ingestion from real-time market data projections.
 
 #### 3. Enterprise RAG Hybrid Search API
 > Retrieval-Augmented Generation service hosted on **Azure App Service**.
 - **Engineering:** Combines vector and keyword search pipelines with automated **PowerShell** deployment and health-check verification scripts.
 
 #### 4. Grocery Ordering & Management System
-> End-to-end operational platform built for an old-age home environment.
+> Operational ordering platform built for an old-age home.
 - **Components:** Pairs a **C# Windows Forms** administrative Matron dashboard and **MySQL** database with a responsive **Node.js** web ordering interface.
 
 ---
@@ -65,5 +65,3 @@
 [![X](https://img.shields.io/badge/X-@dvmisani-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/dvmisani)
 
 </div>
-
-
