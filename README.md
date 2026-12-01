@@ -60,8 +60,9 @@ Backend software engineer building resilient APIs, transactional engines, and cl
 
 <div align="center">
 
-[![Live FinTech API](https://img.shields.io/badge/Live_Demo-FinTech_Ledger_Swagger-0078D4?style=for-the-badge&logo=swagger&logoColor=white)](https://fintech-wallet-ledger-dvmisani.azurewebsites.net/swagger)
+[![Live FinTech API](https://img.shields.io/badge/Live_Demo-FinTech_Ledger_Swagger-0078D4?style=for-the-badge&logo=swagger&logoColor=white)](https://dvmisani.github.io)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-dvmisani-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/dvmisani)
 [![X](https://img.shields.io/badge/X-@dvmisani-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/dvmisani)
 
 </div>
+
